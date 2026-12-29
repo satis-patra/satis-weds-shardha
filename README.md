@@ -19,17 +19,18 @@ Then visit http://localhost:8000.
 6. GitHub will publish the site and show its public URL in the Pages settings.
 
 ## Editing the invitation
-- Names, family names, event dates, timings and venue are in `index.html`.
+- Names, family names, event dates, timings and venue are in `index.html`. The named portrait section uses images in `assets/people/`; update its captions and image paths there when changing people.
 - Colours, typography, spacing and responsive layout are in `style.css`.
 - Countdown target is in `script.js` (`weddingDate`).
 - Replace photographs inside `assets/` while keeping the same filenames, or update the image paths in `index.html` and `style.css`.
+- Wishes submitted through the feedback section appear in the Google Form's Responses tab; link it to a Sheet there to review them in a spreadsheet.
 
 ## Details currently used
 - Satis — son of Mr. Pramod Ku. Patra & Mamata Patra
 - Shardha — daughter of Mr. Subhash Sahu & Sarika Sahu
-- Haldi & Carnival — 9 February 2027, 11:00 AM onwards (Lavender dress code)
-- Sangeet — 9 February 2027, 7:00 PM onwards
-- Marriage Ceremony — 10 February 2027, 12:30 PM onwards
+- Haldi & Carnival — 9 February 2027, 10:30 AM onwards (Yellow dress code)
+- Sangeet — 9 February 2027, 6:00 PM onwards
+- Marriage Ceremony — 10 February 2027, 1:00 PM onwards
 - Reception — 10 February 2027, 7:30 PM onwards
 - Venue — Steel Club, Sector 9, Rourkela, Odisha, India
 
