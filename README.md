@@ -1,4 +1,4 @@
-# Satis & Shardha — Wedding Invitation
+# Satis & Shrada — Wedding Invitation
 
 A mobile-first, static wedding invitation website built with HTML, CSS and vanilla JavaScript. It is ready to deploy with GitHub Pages.
 
@@ -23,11 +23,12 @@ Then visit http://localhost:8000.
 - Colours, typography, spacing and responsive layout are in `style.css`.
 - Countdown target is in `script.js` (`weddingDate`).
 - Replace photographs inside `assets/` while keeping the same filenames, or update the image paths in `index.html` and `style.css`.
+- WhatsApp and other link previews use the Open Graph metadata in `index.html` and the artwork in `assets/social-preview.jpg`.
 - Wishes submitted through the feedback section appear in the Google Form's Responses tab; link it to a Sheet there to review them in a spreadsheet.
 
 ## Details currently used
 - Satis — son of Mr. Pramod Ku. Patra & Mamata Patra
-- Shardha — daughter of Mr. Subhash Sahu & Sarika Sahu
+- Shrada — daughter of Mr. Subhash Sahu & Sarika Sahu
 - Haldi & Carnival — 9 February 2027, 10:30 AM onwards (Yellow dress code)
 - Sangeet — 9 February 2027, 6:00 PM onwards
 - Marriage Ceremony — 10 February 2027, 1:00 PM onwards

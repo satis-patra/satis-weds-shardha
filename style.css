@@ -672,7 +672,7 @@ img {
 
 .people-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 20px;
     max-width: 1000px;
     margin: 52px auto 0
@@ -710,6 +710,11 @@ img {
     object-position: center 35%;
     border-radius: 40% 40% 0 0 / 22% 22% 0 0;
     filter: saturate(.88)
+}
+
+.people-card img.portrait-headroom {
+    top: 44%;
+    object-position: center top
 }
 
 .people-card figcaption {
