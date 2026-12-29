@@ -33,6 +33,6 @@ Then visit http://localhost:8000.
 - Sangeet — 9 February 2027, 6:00 PM onwards
 - Marriage Ceremony — 10 February 2027, 1:00 PM onwards
 - Reception — 10 February 2027, 7:30 PM onwards
-- Venue — Steel Club, Sector 9, Rourkela, Odisha, India
+- Venue — Steel Club, Sector 9, Raurkela, Odisha, India
 
 The venue links open a Google Maps search for the supplied venue name. Please verify the exact map pin before sharing widely.
