@@ -1,7 +1,7 @@
 const menuButton = document.querySelector('.menu-toggle'); const nav = document.querySelector('.nav');
 menuButton.addEventListener('click', () => { const open = nav.classList.toggle('open'); menuButton.setAttribute('aria-expanded', String(open)); menuButton.textContent = open ? '×' : '☰' });
 nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false'); menuButton.textContent = '☰' }));
-const weddingDate = new Date('2027-02-10T12:30:00+05:30').getTime();
+const weddingDate = new Date('2027-02-10T13:00:00+05:30').getTime();
 function updateCountdown() { const now = Date.now(); let diff = Math.max(0, weddingDate - now); const units = { days: 86400000, hours: 3600000, minutes: 60000, seconds: 1000 }; for (const [id, size] of Object.entries(units)) { const el = document.getElementById(id); el.textContent = String(Math.floor(diff / size)); diff %= size } }
 updateCountdown(); setInterval(updateCountdown, 1000);
 const gate = document.getElementById('opening-gate');
@@ -36,6 +36,7 @@ gateOpenVideo?.addEventListener('ended', () => {
     window.setTimeout(() => {
         gate.classList.add('is-open');
         document.body.classList.remove('gate-locked');
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     }, 5600);
 });
 
@@ -109,3 +110,30 @@ if (scratchCard && scratchCanvas) {
     scratchCanvas.addEventListener('pointerup', () => { drawing = false; });
     scratchCanvas.addEventListener('pointercancel', () => { drawing = false; });
 }
+
+const wishesForm = document.getElementById('wishes-form');
+const wishesResponse = document.querySelector('.wishes-response');
+const wishStatus = document.getElementById('wish-status');
+let wishSubmissionPending = false;
+let wishSubmissionTimeout;
+
+wishesForm?.addEventListener('submit', () => {
+    wishSubmissionPending = true;
+    wishStatus.textContent = 'Sending your wish...';
+    wishesForm.querySelector('button[type="submit"]').disabled = true;
+    wishSubmissionTimeout = window.setTimeout(() => {
+        if (!wishSubmissionPending) return;
+        wishSubmissionPending = false;
+        wishesForm.querySelector('button[type="submit"]').disabled = false;
+        wishStatus.textContent = 'We could not confirm the submission. Please try again.';
+    }, 20000);
+});
+
+wishesResponse?.addEventListener('load', () => {
+    if (!wishSubmissionPending) return;
+    window.clearTimeout(wishSubmissionTimeout);
+    wishSubmissionPending = false;
+    wishesForm.reset();
+    wishesForm.querySelector('button[type="submit"]').disabled = false;
+    wishStatus.textContent = 'Thank you! Your wish has been sent.';
+});
